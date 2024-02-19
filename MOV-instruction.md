@@ -1,4 +1,4 @@
-## MOV Instruction
+## MOV instruction
 
 ### Usage
 - `mov`: Transfer data between registers, constants, and variables.
@@ -11,5 +11,5 @@
 - `mov var2, var1`: Move data from one variable to another.
 - `mov var2, 7`: Move a number to a variable.
 
-### Binary Code and Error Checks
+### Binary code and error checks
 - Binary code and specific error checks are provided in the detailed documentation.
