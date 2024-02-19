@@ -1,4 +1,4 @@
-## GOTO instruction
+## goto instruction
 
 ### Usage
 - `goto`: Jump to a specified label.
