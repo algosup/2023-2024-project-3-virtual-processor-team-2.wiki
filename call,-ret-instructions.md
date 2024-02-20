@@ -1,5 +1,3 @@
-## call, ret instruction
-
 ### Usage
 - `call`: Call a subroutine.
 - `ret`: Return from a subroutine.
