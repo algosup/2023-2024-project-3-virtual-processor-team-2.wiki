@@ -1,7 +1,5 @@
 # Virtual processor Team 2 Wiki
 
-# Overview: 2023-2024 Virtual Processor Project
-
 ## Project Introduction
 
 Welcome to the 2023-2024 Virtual Processor Project. This initiative aims to develop a virtual processor capable of interpreting and running assembly code. The project is a blend of software engineering and computer architecture, bridging the gap between high-level programming and low-level machine operations.
