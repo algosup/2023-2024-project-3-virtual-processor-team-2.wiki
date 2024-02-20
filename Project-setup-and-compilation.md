@@ -13,6 +13,7 @@ Start by cloning the project repository to your local machine. Use the following
 
 ```sh
 git clone [repository URL]
+```
 
 ## Opening the project
 
