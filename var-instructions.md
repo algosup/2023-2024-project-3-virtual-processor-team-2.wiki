@@ -1,5 +1,3 @@
-## var Instruction
-
 ### Usage
 - `var`: Declare and initialize a variable.
 
