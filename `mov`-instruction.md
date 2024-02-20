@@ -1,6 +1,4 @@
-# MOV Instruction
-
-The `MOV` instruction in the Virtual Processor's assembly language is essential for data transfer operations.
+The `mov` instruction in the Virtual Processor's assembly language is essential for data transfer operations.
 
 ## Instruction variants
 
