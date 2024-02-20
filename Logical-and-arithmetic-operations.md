@@ -27,6 +27,7 @@ add rg1, rg2   ; Adds the values in rg1 and rg2
 sub rg1, 5     ; Subtracts 5 from the value in rg1
 mul rg1, var1  ; Multiplies rg1 by the value in var1
 div rg1, rg2   ; Divides the value in rg1 by the value in rg2
+```
 
 ## Logical instructions
 
