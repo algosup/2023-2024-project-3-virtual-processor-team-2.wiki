@@ -1,24 +1,24 @@
-Stack operations in the assembly language for the Virtual Processor are essential for managing data storage and retrieval in a Last-In-First-Out (LIFO) manner.
+Stack operations are crucial in managing the flow and state of programs in the Virtual Processor's assembly language. These operations allow for dynamic data storage and retrieval.
 
-## push instruction
+## `push` instruction
 
 ### Syntax and usage
 - **Syntax**: `push rg2`
-- **Function**: Pushes the value in register `rg2` onto the top of the stack.
-- **Binary code**: `0010 0010 0000 0000`
+- **Function**: Pushes the content of register `rg2` onto the stack.
+- **Binary code**: `0010 0010 0000 0000` (Op code: `0 0100`, Register: `rg2`)
 - **Error check**: 
-  - Confirm the existence of the specified register.
-  - Ensure it's not a reserved register (like register 3).
+  - Confirm the register exists and is not reserved.
+  - Avoid using non-existent or specific registers like register 3.
 
-## pop instruction
+## `pop` instruction
 
 ### Syntax and usage
 - **Syntax**: `pop rg2`
-- **Function**: Pops the top value off the stack and stores it in register `rg2`.
-- **Binary code**: `0011 0010 0000 0000`
+- **Function**: Pops the top value from the stack into register `rg2`.
+- **Binary code**: `0011 0010 0000 0000` (Op code: `0 0110`, Register: `rg2`)
 - **Error check**: 
-  - Check that the register is not read-only (like register 3).
-  - Validate the existence of the register.
+  - Ensure the register is not read-only.
+  - Check the existence of the register.
 
 ## Examples
 
