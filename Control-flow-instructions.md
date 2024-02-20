@@ -1,27 +1,24 @@
-Control flow instructions are crucial in the assembly language for the Virtual Processor, directing the flow of execution within the program.
+Control flow instructions in the virtual processor's assembly language guide the program's execution flow.
 
-## goto instruction
+## `goto` instruction
 
-### Syntax and usage
 - **Syntax**: `goto label1`
-- **Function**: Unconditionally jumps to the specified label.
-- **Binary code**: `0000 1000 0101 0110` (label id)
-- **Error check**: Ensure the label exists.
+- **Binary code**: `0000 1000 0101 0110` (Op code: `0 0001`)
+- **Usage**: Unconditionally jumps to the specified label.
+- **Error check**: Confirm label existence.
 
-## call instruction
+## `call` instruction
 
-### Syntax and usage
 - **Syntax**: `call label1`
-- **Function**: Calls a subroutine located at `label1`.
-- **Binary code**: `0001 0000 0101 0110` (label id)
-- **Error check**: Verify the existence of the label.
+- **Binary code**: `0001 0000 0101 0110` (Op code: `00010`)
+- **Usage**: Calls a subroutine at `label1`.
+- **Error check**: Verify label existence.
 
-## ret instruction
+## `ret` instruction
 
-### Syntax and usage
 - **Syntax**: `ret`
-- **Function**: Returns from a subroutine to the calling point.
-- **Binary code**: `1011 0000 0000 0000`
+- **Binary code**: `1011 0000 0000 0000` (Op code: `1 0110`)
+- **Usage**: Returns from a subroutine.
 - **Error check**: Use only after a `call` instruction.
 
 ## Examples
