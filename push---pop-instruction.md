@@ -1,5 +1,3 @@
-## push / pop Instruction
-
 ### Usage
 - `push`: Push a value onto the stack.
 - `pop`: Pop a value off the stack.
