@@ -1,8 +1,8 @@
 Variable management in the Virtual Processor's assembly language involves declaring, initializing, and manipulating variables for data storage and retrieval.
 
-## `var` instruction
+#### `var` instruction
 
-### Syntax and usage
+**Syntax and usage**
 - **Syntax**: `var name, value`
 - **Function**: Declares a variable with a given name and initializes it with a value.
 - **Binary code**: 
@@ -12,7 +12,7 @@ Variable management in the Virtual Processor's assembly language involves declar
   - Avoid redeclaration of existing variables.
   - Adhere to size constraints (not exceeding 256 bytes).
 
-### Example
+**Example**
 - **Declaring a numeric variable**:
   ```assembly
   var myVar, 10  ; Declares variable 'myVar' with an initial value of 10
