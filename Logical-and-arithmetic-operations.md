@@ -1,5 +1,3 @@
-## Logical and arithmetic operations
-
 ### Usage
 - Perform various logical (`xor`, `and`, `or`, `not`) and arithmetic (`add`, `sub`, `mul`, `div`, `mod`) operations.
 
