@@ -1,5 +1,3 @@
-## mov instruction
-
 ### Usage
 - `mov`: Transfer data between registers, constants, and variables.
 
