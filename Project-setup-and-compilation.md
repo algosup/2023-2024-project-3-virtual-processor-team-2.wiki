@@ -7,6 +7,8 @@ Ensure you have the following tools installed before you begin:
 - Visual Studio Code (Recommended IDE)
 - CMake (Build system)
 
+How to install CMake: https://earthly.dev/blog/installandrun-cmake-on-windows/
+
 ## Cloning the repository
 
 Start by cloning the project repository to your local machine. Use the following command in your terminal:
