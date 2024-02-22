@@ -8,7 +8,7 @@
 ---
 **Project's architecture**: 
 
-![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/3f08c2ca-0a27-448b-944e-f2c4f69f8e06)
+![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/0d52d27b-55bb-48ab-9be9-d6ead9d5fed4)
 
 ---
 **Builder's state diagram**:
