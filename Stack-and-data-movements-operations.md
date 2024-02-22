@@ -89,3 +89,25 @@ Stack operations in the Virtual Processor's assembly language are crucial for ma
   main:
       call subroutine     ; Call the subroutine
       ; Execution continues here after the subroutine returns
+
+## LIFO method
+
+### Definition
+LIFO (Last-In First-Out) is a method used for processing data where the most recently added item is the first to be removed. For example: if we put a book on a pile of book, if someone wants to read one, he will most likely pick up the one at the top, which was the last added.
+
+Nowadays, the methid isn't very common due to its more complex and the involvement of more delicate stocks. Indeed, its use depends on the type of merchandise to be stocked, as some goods can deteriorate or become obsolete, rendering them unsellable if kept for too long.
+
+Let's imagine a supermarket manager stocking merchandises: at first, alcohol is a type of merchandise that can benefit from longer storage since it requires aging in a cellar. Similarly, dry goods such as grains, sand, or gravel may be subject to inflation, making the LIFO method better suited for their management.
+
+### Usage
+In this project, the LIFO is used to take the value of one register in the stack. Then, we could take it back at any moment when needed.
+
+### Example
+
+```assembly
+; Example of LIFO use with the register 0
+
+    mov rg0, 10
+    push rg0 ; stack[0] = rg0 == 10                                                       
+    pop ; stack[0] = NULL (empty)
+    ; ...
