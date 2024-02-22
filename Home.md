@@ -10,10 +10,10 @@ The primary goal is to create a virtual processor and an accompanying interprete
 
 ## Development specifications
 
-- **Programming Language**: The project is to be developed in plain, portable C, using only the C standard libraries.
-- **Recommended Tools**:
+- **Programming language**: The project is to be developed in plain, portable C, using only the C standard libraries.
+- **Recommended tools**:
   - **Compiler**: gcc (GNU Compiler Collection)
-  - **Integrated Development Environment (IDE)**: Visual Studio Code
+  - **Integrated development environment (IDE)**: Visual Studio Code
   - **CMake**
 
 ## Assembly language requirements
