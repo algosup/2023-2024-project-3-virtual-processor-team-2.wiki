@@ -18,6 +18,7 @@ mainLoop:
 
 ; Jumping to 'mainLoop'
 goto mainLoop   ; Control of the program jumps to the 'mainLoop' label
+```
 
 2. **Calling a subroutine**:
    ```assembly
@@ -29,6 +30,7 @@ computeValue:
 ; In the main program
 call computeValue  ; Calls the subroutine 'computeValue'
 ; Execution continues here after the subroutine finishes
+```
 
 
 3. **Returning from a subroutine**:
@@ -41,4 +43,5 @@ computeValue:
 ; In the main program
 call computeValue  ; Calls 'computeValue'
 ; Execution resumes here after 'computeValue' completes
+```
 
