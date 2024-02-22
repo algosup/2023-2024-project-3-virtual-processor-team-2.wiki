@@ -11,12 +11,34 @@ Control flow instructions in the virtual processor's assembly language guide the
 
 1. **Using goto**:
    ```assembly
-   goto mainLoop   ; Jumps to the label 'mainLoop'
+   ; Assume 'mainLoop' is a label defined elsewhere in the code
+mainLoop:
+    ; Some code here
+    ; ...
+
+; Jumping to 'mainLoop'
+goto mainLoop   ; Control of the program jumps to the 'mainLoop' label
 
 2. **Calling a subroutine**:
    ```assembly
-   call computeValue  ; Calls the subroutine 'computeValue'
+; Defining a subroutine
+computeValue:
+    ; Code for the subroutine
+    ret  ; Returns to the calling location
+
+; In the main program
+call computeValue  ; Calls the subroutine 'computeValue'
+; Execution continues here after the subroutine finishes
+
 
 3. **Returning from a subroutine**:
    ```assembly
-   ret  ; Returns control to the point after the last call
+   ; Subroutine definition
+computeValue:
+    ; Code for the subroutine
+    ret  ; Returns control to the instruction after the 'call computeValue'
+
+; In the main program
+call computeValue  ; Calls 'computeValue'
+; Execution resumes here after 'computeValue' completes
+
