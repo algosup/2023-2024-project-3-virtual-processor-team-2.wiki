@@ -1,3 +1,5 @@
+**Virtual memory architecture**:
+
 ![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/cd480d69-7e14-4e17-8172-dccd363cc93d)
 
 ---
