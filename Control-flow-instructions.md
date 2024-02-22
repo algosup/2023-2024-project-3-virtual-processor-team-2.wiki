@@ -22,26 +22,26 @@ Control flow instructions in the virtual processor's assembly language guide the
 
 2. **Calling a subroutine**:
    ```assembly
-; Defining a subroutine
-computeValue:
-    ; Code for the subroutine
-    ret  ; Returns to the calling location
+   ; Defining a subroutine
+   computeValue:
+       ; Code for the subroutine
+       ret  ; Returns to the calling location
 
-; In the main program
-call computeValue  ; Calls the subroutine 'computeValue'
-; Execution continues here after the subroutine finishes
-```
+   ; In the main program
+   call computeValue  ; Calls the subroutine 'computeValue'
+   ; Execution continues here after the subroutine finishes
+   ```
 
 
 3. **Returning from a subroutine**:
    ```assembly
    ; Subroutine definition
-computeValue:
-    ; Code for the subroutine
-    ret  ; Returns control to the instruction after the 'call computeValue'
+   computeValue:
+       ; Code for the subroutine
+       ret  ; Returns control to the instruction after the 'call computeValue'
 
-; In the main program
-call computeValue  ; Calls 'computeValue'
-; Execution resumes here after 'computeValue' completes
-```
+   ; In the main program
+   call computeValue  ; Calls 'computeValue'
+   ; Execution resumes here after 'computeValue' completes
+   ```
 
