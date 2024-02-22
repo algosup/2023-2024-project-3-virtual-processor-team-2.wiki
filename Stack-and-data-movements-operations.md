@@ -1,33 +1,3 @@
-Stack operations in the Virtual Processor's assembly language are crucial for managing data in a Last-In-First-Out (LIFO) manner, particularly for subroutine calls and local variable storage. Additionally, the `mov` instruction is essential for various data transfer operations.
-
-## `push` and `pop` instructions
-
-### `push`
-- **Syntax**: `push rgX`
-- **Function**: Pushes the value in register `rgX` onto the stack.
-- **Binary Code**: Dependent on the specific register, e.g., `0010 0010 0000 0000` for `push rg2`.
-- **Usage**: Used for saving the current state of a register before modifying it or for preparing arguments for subroutine calls.
-
-### `pop`
-- **Syntax**: `pop rgX`
-- **Function**: Pops the top value from the stack into register `rgX`.
-- **Binary Code**: Based on the specific register, e.g., `0011 0010 0000 0000` for `pop rg2`.
-- **Usage**: Typically used to restore the value of a register or to retrieve subroutine call results.
-
-## `pusha` and `popa` instructions
-
-### `pusha`
-- **Syntax**: `pusha`
-- **Function**: Pushes the contents of all registers onto the stack.
-- **Binary Code**: `0001 1000 0000 1100` for the `pusha` instruction.
-- **Usage**: Used for saving the current state of all registers, typically at the beginning of a subroutine.
-
-### `popa`
-- **Syntax**: `popa`
-- **Function**: Pops values from the stack into all registers, except for register 3 which is read-only.
-- **Binary Code**: `0001 1000 0000 1101` for the `popa` instruction.
-- **Usage**: Used to restore the state of all registers, typically at the end of a subroutine.
-
 ## `mov` instruction variants
 
 The `mov` instruction is crucial for transferring data between registers, variables, and immediate values.
@@ -62,26 +32,6 @@ The `mov` instruction is crucial for transferring data between registers, variab
 - **Binary Code**: `1100 0000 1101 0110` (var2 id), `0000 0000 0000 0111` (Op code: 0 0000)
 - **Usage**: Assigns an immediate value to a variable.
 
-## Usage examples
-
-### Using `push`:
-- `push rg1`: Pushes the value in `rg1` onto the stack.
-
-### Using `pop`:
-- `pop rg2`: Pops the top value from the stack into `rg2`.
-
-### Using `pusha` & `popa`:
-- Subroutine example: 
-  ```assembly
-  subroutine:
-      pusha               ; Push all register values onto the stack
-      ; Perform various operations
-      popa                ; Pop all register values back from the stack
-      ret                 ; Return from the subroutine
-  main:
-      call subroutine     ; Call the subroutine
-      ; Execution continues here after the subroutine returns
-
 ### `mov` instruction usage:
 - Loading an Immediate Value:
    ```assembly
@@ -96,3 +46,46 @@ The `mov` instruction is crucial for transferring data between registers, variab
    mov rg3, varName  ; Move the value of varName into rg3
    mov varName, rg3  ; Store the value of rg3 in varName
    ```
+---
+
+Stack operations in the Virtual Processor's assembly language are crucial for managing data in a Last-In-First-Out (LIFO) manner, particularly for subroutine calls and local variable storage. Additionally, the `mov` instruction is essential for various data transfer operations.
+
+## `push` and `pop` instructions
+
+### `push`
+- **Syntax**: `push rgX`
+- **Function**: Pushes the value in register `rgX` onto the stack.
+- **Binary Code**: Dependent on the specific register, e.g., `0010 0010 0000 0000` for `push rg2`.
+- **Usage**: Used for saving the current state of a register before modifying it or for preparing arguments for subroutine calls.
+
+### `pop`
+- **Syntax**: `pop rgX`
+- **Function**: Pops the top value from the stack into register `rgX`.
+- **Binary Code**: Based on the specific register, e.g., `0011 0010 0000 0000` for `pop rg2`.
+- **Usage**: Typically used to restore the value of a register or to retrieve subroutine call results.
+
+## `pusha` and `popa` instructions
+
+### `pusha`
+- **Syntax**: `pusha`
+- **Function**: Pushes the contents of all registers onto the stack.
+- **Binary Code**: `0001 1000 0000 1100` for the `pusha` instruction.
+- **Usage**: Used for saving the current state of all registers, typically at the beginning of a subroutine.
+
+### `popa`
+- **Syntax**: `popa`
+- **Function**: Pops values from the stack into all registers, except for register 3 which is read-only.
+- **Binary Code**: `0001 1000 0000 1101` for the `popa` instruction.
+- **Usage**: Used to restore the state of all registers, typically at the end of a subroutine.
+
+### Using `pusha` & `popa`:
+- Subroutine example: 
+  ```assembly
+  subroutine:
+      pusha               ; Push all register values onto the stack
+      ; Perform various operations
+      popa                ; Pop all register values back from the stack
+      ret                 ; Return from the subroutine
+  main:
+      call subroutine     ; Call the subroutine
+      ; Execution continues here after the subroutine returns
