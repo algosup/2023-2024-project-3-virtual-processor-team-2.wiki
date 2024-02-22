@@ -12,12 +12,12 @@ Control flow instructions in the virtual processor's assembly language guide the
 1. **Using goto**:
    ```assembly
    ; Assume 'mainLoop' is a label defined elsewhere in the code
-mainLoop:
-    ; Some code here
-    ; ...
+   mainLoop:
+       ; Some code here
+       ; ...
 
-; Jumping to 'mainLoop'
-goto mainLoop   ; Control of the program jumps to the 'mainLoop' label
+   ; Jumping to 'mainLoop'
+   goto mainLoop   ; Control of the program jumps to the 'mainLoop' label
    ```
 
 2. **Calling a subroutine**:
