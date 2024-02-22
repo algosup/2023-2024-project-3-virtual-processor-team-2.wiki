@@ -18,7 +18,7 @@ mainLoop:
 
 ; Jumping to 'mainLoop'
 goto mainLoop   ; Control of the program jumps to the 'mainLoop' label
-```
+   ```
 
 2. **Calling a subroutine**:
    ```assembly
