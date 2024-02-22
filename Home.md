@@ -2,11 +2,11 @@
 
 ## Project introduction
 
-Welcome to the virtual processor Team 2 wiki! This initiative aims to develop a virtual processor capable of interpreting and running assembly code. The project is a blend of software engineering and computer architecture, bridging the gap between high-level programming and low-level machine operations.
+Welcome to the virtual processor Team 2 wiki! This project aims to develop a virtual processor capable of interpreting and running our custom assembly language. The project is a blend of software engineering and computer architecture, bridging the gap between high-level programming and low-level machine operations.
 
 ## Goal of the project
 
-The primary goal is to create a virtual processor and an accompanying interpreter. This system will enable the execution of a custom assembly language(we chose "AT2" as name), designed specifically for this processor. The project focuses on understanding and implementing core concepts of computer architecture and assembly language processing in a virtual environment.
+The primary goal is to create a virtual processor and an accompanying interpreter. This system will enable the execution of a custom assembly language(we chose "AT2" as a name), designed specifically for this processor. The project focuses on understanding and implementing core concepts of computer architecture and assembly language processing in a virtual environment.
 
 ## Development specifications
 
