@@ -1,6 +1,6 @@
 Variable management in the Virtual Processor's assembly language involves declaring, initializing, and manipulating variables for data storage and retrieval.
 
-#### `var` instruction
+## `var` instruction
 
 **Syntax and usage**
 - **Syntax**: `var name, value`
@@ -21,3 +21,39 @@ Variable management in the Virtual Processor's assembly language involves declar
    ```assembly
    var myString, "Hello"  ; Declares a string variable 'myString'
 
+## Types of variables
+
+### Integer
+
+An integer is a whole number represented in binary format. It is a fundamental data type used in programming to store numerical values without fractional parts. Integers can be either signed or unsigned, depending on whether they include negative values or not.
+
+```assembly
+   var myNumber, 12  ; Declares an integer variable 'myNumber'
+
+### Character
+
+A character represents a single unit of text or symbol, typically using the ASCII(American Standard Code for Information Interchange) values. We need ' ' to declare one.
+
+```assembly
+   var myChar, 'c'  ; Declares an character variable 'myChar'
+
+
+### String
+
+A string is a sequence of characters used to represent text. To declare one, you need to use the " ".
+
+```assembly
+   var myString, "wikipage"  ; Declares an string variable 'myString'
+
+### Hexadecimal
+
+It defines the lexical convention for using hexadecimal numbers used in many programming languages, like in AT2. First, we need the prefix "Ox" to declare one.
+
+```assembly
+   var color, 0x  
+
+(TBD)
+
+### Binary
+
+(TBD)
