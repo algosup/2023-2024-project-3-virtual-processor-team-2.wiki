@@ -1,0 +1,11 @@
+![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/cd480d69-7e14-4e17-8172-dccd363cc93d)
+
+![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/1a39934e-c4f2-4b4e-b891-f8ba73059c2d)
+
+![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/3f08c2ca-0a27-448b-944e-f2c4f69f8e06)
+
+![image](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/49e96120-b1f9-478b-935e-481b8e722217)
+
+![data_structure_diagram](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/d0f273b9-f5eb-418b-b0d8-1d9defef6a98)
+
+![State-Diagram-parserC](https://github.com/algosup/2023-2024-project-3-virtual-processor-team-2/assets/145995909/55239975-9c7c-4b38-8d1c-97d92f30219b)
