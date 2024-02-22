@@ -17,9 +17,9 @@ The following table lists the available interrupt instructions, their codes, bin
 | if_and           | cmp and   | 4    | 0000 0100   | Reg 0 / Reg 1  | Do AND comparison               |
 | if_xor           | cmp xor   | 5    | 0000 0101   | Reg 0 / Reg 1  | Do XOR comparison               |
 | if_lt            | cmp less  | 6    | 0000 0110   | Reg 0 / Reg 1  | Do less than comparison         |
-| if_lte           | cmp less= | 7    | 0000 0111   | Reg 0 / Reg 1  | Do less or equal comparison     |
+| if_lte           | cmp less or equal | 7    | 0000 0111   | Reg 0 / Reg 1  | Do less or equal comparison     |
 | if_gt            | cmp great | 8    | 0000 1000   | Reg 0 / Reg 1  | Do greater than comparison      |
-| if_gte           | cmp great=| 9    | 0000 1001   | Reg 0 / Reg 1  | Do greater or equal comparison  |
+| if_gte           | cmp great or equal| 9    | 0000 1001   | Reg 0 / Reg 1  | Do greater or equal comparison  |
 | if_eq            | cmp equal | 10   | 0000 1010   | Reg 0 / Reg 1  | Do equal comparison             |
 | if_neq           | cmp not eq| 11   | 0000 1011   | Reg 0 / Reg 1  | Do not equal comparison         |
 | pusha            | pusha     | 12   | 0000 1100   | /              | Push all registers on the stack |
