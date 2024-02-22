@@ -23,6 +23,8 @@ Arithmetic operations include addition, subtraction, multiplication, and divisio
 ### Examples
 
 ```assembly
+mov rg1, 3
+mov rg2, 5
 add rg1, rg2   ; Adds the values in rg1 and rg2
 sub rg1, 5     ; Subtracts 5 from the value in rg1
 mul rg1, var1  ; Multiplies rg1 by the value in var1
