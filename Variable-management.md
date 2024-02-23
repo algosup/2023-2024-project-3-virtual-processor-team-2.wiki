@@ -29,6 +29,7 @@ An integer is a whole number represented in binary format. It is a fundamental d
 
 ```assembly
    var myNumber, 12  ; Declares an integer variable 'myNumber'
+ ```
 
 ### Character
 
@@ -36,7 +37,7 @@ A character represents a single unit of text or symbol, typically using the ASCI
 
 ```assembly
    var myChar, 'c'  ; Declares an character variable 'myChar'
-
+ ```
 
 ### String
 
@@ -44,16 +45,22 @@ A string is a sequence of characters used to represent text. To declare one, you
 
 ```assembly
    var myString, "wikipage"  ; Declares an string variable 'myString'
+ ```
 
 ### Hexadecimal
 
 It defines the lexical convention for using hexadecimal numbers used in many programming languages, like in AT2. First, we need the prefix "Ox" to declare one.
 
 ```assembly
-   var color, 0x  
-
-(TBD)
+   var color, 0xFE84AC ;We declare the color pink
+   draw color ; we display the content of the color
+ ```
 
 ### Binary
 
-(TBD)
+In AT2, binary values are represented by a sequence of digits, where each of them can be either 0 or 1. The prefix "0b" is required to declare one.
+
+```assembly
+   var letter, 0b01011000 ;We declare the character 0b01011000(X)
+   draw letter; we display the content of the letter
+ ```
